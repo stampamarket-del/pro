@@ -1,0 +1,8 @@
+{
+  "name": "Fidelity Pro",
+  "description": "Un sistema completo per gestire carte fedeltà con ricariche verificate tramite scontrino. Dispone di un'area clienti per il monitoraggio dei punti e un'area admin per la gestione delle approvazioni.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
